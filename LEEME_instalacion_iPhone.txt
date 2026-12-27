@@ -1,0 +1,22 @@
+FORMA FITNESS — INSTALACIÓN EN IPHONE
+
+IMPORTANTE
+El paquete ya incluye manifest, iconos y service worker para guardar la aplicación en caché y abrirla sin conexión después de la primera carga. Para que iOS permita instalarla y usar el modo sin conexión, debe publicarse en una dirección HTTPS. Abrir el HTML desde Archivos no basta.
+
+PASOS
+1. Descomprime el ZIP conservando juntos todos los archivos.
+2. Publica los archivos en la raíz de un sitio HTTPS (por ejemplo, GitHub Pages o un hosting estático HTTPS).
+3. En el iPhone, abre en Safari la dirección HTTPS que contiene forma_fitness_iphone.html.
+4. Espera a que la página cargue completamente mientras tienes conexión.
+5. En Safari, pulsa Compartir > Añadir a pantalla de inicio > Añadir.
+6. Abre Forma Fitness desde el nuevo icono. Vuelve a abrirla una vez con conexión para que se complete la caché.
+7. Después de eso, las secciones principales quedan disponibles sin datos, siempre que el contenido se haya almacenado correctamente.
+
+DATOS Y PRIVACIDAD
+Los registros se guardan en el almacenamiento local del navegador instalado. No se sincronizan automáticamente con otros dispositivos. Usa la sección Datos > Descargar copia de seguridad y guarda el JSON en un lugar seguro. No borres los datos de Safari ni desinstales la app sin exportar primero el respaldo.
+
+LIMITACIONES
+- La primera instalación y carga requieren internet.
+- El modo sin conexión se activa después de la primera carga y caché correcta.
+- El almacenamiento local puede perderse si se borran los datos del sitio o se desinstala la aplicación; exporta respaldos.
+- No incluye notificaciones push ni sincronización en la nube.
